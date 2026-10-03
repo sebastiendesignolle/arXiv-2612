@@ -1,0 +1,10 @@
+[deps]
+BellPolytopes = "38bdb6f4-c11c-4b2a-9c62-3601ea4ec58a"
+DoubleFloats = "497a8b3b-efae-58df-a0af-a86822472b78"
+Ket = "412c778c-4733-41d8-b706-9e072557ba34"
+Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
+MultiFloats = "bdf0d083-296b-4888-a5b6-7498122e68a5"
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
+
+[compat]
+BellPolytopes = "0.2.2"
